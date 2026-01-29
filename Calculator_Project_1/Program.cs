@@ -6,6 +6,7 @@ namespace PersonalCalculator
     {
         static void Main(string[] args)
         {
+           
             double firstNumber;
             double secondNumber;
             int choice;
@@ -34,8 +35,23 @@ namespace PersonalCalculator
 
             choice =int.Parse(Console.ReadLine());
 
+            /*
+             * Coursera code is as follows:
+             * double result = 0;
+             * string operator = "";
+             *
+             */
+
             if (choice == 1)
             {
+                // Coursera code example is as follows:
+                /*
+                 * result = firstNumber + secondNumber;
+                 * opetaor = "+";
+                 *
+                 * This is the same for all the operations: -, /,% etc.    
+                 *
+                 */
                 Console.WriteLine($"\nResult: {firstNumber} + {secondNumber} = {firstNumber + secondNumber}");
             }
             else if (choice == 2)
